@@ -1,5 +1,11 @@
 # @wexio/messenger-widget-react
 
+## 1.10.2
+
+### Patch Changes
+
+- d259852: React embed: a language picked in the Profile tab now stays when the visitor opens another tab. Each tab re-reported the operator's language strategy, and in preview that put the widget back in the strategy's language.
+
 ## 1.10.1
 
 ### Patch Changes
