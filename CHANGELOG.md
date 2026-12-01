@@ -1,5 +1,11 @@
 # @wexio/messenger-widget-react
 
+## 1.10.1
+
+### Patch Changes
+
+- 273d0b2: Preview: a language picked in the Profile tab now stays. In the dashboard preview the widget switched back to the strategy's language right after the pick.
+
 ## 1.10.0
 
 ### Minor Changes
