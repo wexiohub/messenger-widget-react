@@ -1,5 +1,23 @@
 # @wexio/messenger-widget-react
 
+## 1.10.0
+
+### Minor Changes
+
+- 2f192f7: Booking for businesses with many services and several locations:
+
+  - **Locations.** With two or more locations the booking starts with "Choose a location" (grouped by city, the visitor's last location first). Services, categories and times are that location's. The details step shows the location with Change. A host can preselect one: `booking={{ location }}`, `booking-location`, `data-booking-location`, or `book` with `locationId`.
+  - **Service categories.** The services page shows category cards (picture or colour), then the uncategorised services. A search across names and categories appears above 10 services, also in the "Choose a service" sheet on the calendar. The specialist sheet gets the same search above 10 specialists.
+  - **Starting prices.** A "from" price ("from €40") shows on service rows, Home and the summary.
+  - **Direct booking.** The host action `book` takes `serviceId` and `locationId`, so a site button can open one service's calendar at one location.
+  - **Older backends.** A backend without these fields keeps working exactly as before: the widget retries the old request once.
+
+  Also in this release:
+
+  - **Russian.** The widget speaks Russian (`ru`), picked like the other locales (`?lang=`, cookie, the operator's strategy, then the browser).
+  - **"The team will be back".** Outside working hours the pending note reads naturally in every locale: "back today at 10:00", "back tomorrow at 10:00" or "back on Monday at 10:00".
+  - **Booking header.** When the booking is confirmed by email, the form header says so.
+
 ## 1.9.4
 
 ### Patch Changes

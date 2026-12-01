@@ -307,7 +307,8 @@ export interface HostTargets {
  * A host action. `send` without `threadId` starts a new thread; `draft: true` only fills the composer.
  */
 export type HostAction =
-  | { type: "book"; id: string }
+  /** `serviceId` / `locationId` start at that service / location (their steps are skipped). */
+  | { type: "book"; id: string; serviceId?: string; locationId?: string }
   | { type: "open-thread"; id: string }
   | { type: "send"; text: string; threadId?: string; draft?: boolean };
 
@@ -331,8 +332,8 @@ export interface WexioWidgetProps {
   theme?: "light" | "dark" | "auto";
   /** Launcher offset in px from its corner. */
   offset?: { x?: number; y?: number };
-  /** Narrow the booking services of the Home booking block to these service ids. Compared by content. */
-  booking?: { services?: string[] };
+  /** `services`: narrow the booking services to these ids; `location`: preselect the booking location. Compared by content. */
+  booking?: { services?: string[]; location?: string };
   /** Presentation patch over the resolved config (status, branding and security are ignored). Memoise it. */
   configOverride?: Partial<InjectableWidgetConfig>;
   /** What the host can point actions at: the bookings and the visitor's threads. Fires when it changes. */
