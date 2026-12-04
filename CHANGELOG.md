@@ -1,5 +1,14 @@
 # @wexio/messenger-widget-react
 
+## 1.10.3
+
+### Patch Changes
+
+- 303774c: Booking for calendars connected to a business system (such as a clinic CRM):
+  - **Nothing bookable online.** When the calendar has no service open for online booking, the booking screen shows the business's message with "Write to us" instead of "Something went wrong".
+  - **Phone instead of email.** When the calendar sends no confirmation email, the form asks for what the business set (a phone), email is no longer forced, the header shows just the duration ("30 min") and the confirmation does not say "Invite sent to".
+  - **The clinic calls back.** When the system could not take the booking automatically, the visitor sees the business's message ("The clinic will contact you") with Done, not an error.
+
 ## 1.10.2
 
 ### Patch Changes
