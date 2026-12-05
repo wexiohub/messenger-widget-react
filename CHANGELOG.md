@@ -1,5 +1,11 @@
 # @wexio/messenger-widget-react
 
+## 1.10.4
+
+### Patch Changes
+
+- 4a5378b: Booking: a block or button that points at a booking option the business has deleted shows the business's message ("This booking option no longer exists") with "Write to us" instead of "Something went wrong".
+
 ## 1.10.3
 
 ### Patch Changes
